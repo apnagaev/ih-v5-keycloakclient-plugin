@@ -9,6 +9,8 @@
 
 Это форк [intrahouseio/ih-v5-keycloakclient-plugin](https://github.com/intrahouseio/ih-v5-keycloakclient-plugin). Исходный плагин сделан для IntraSCADA; здесь он доработан и проверен на intraHouse 5.19.33. Отличия от исходного — в разделе [Изменения](#изменения).
 
+**Каналы Nagaev Project** · [MAX](https://max.ru/channel_nagaevproject) · [Telegram](https://t.me/nagaevproject)
+
 ## Как это работает
 
 ```
